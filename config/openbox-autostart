@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+export DISPLAY=:0
+xset -dpms
+xset s off
+xset s noblank
+setxkbmap -layout us 2>/dev/null || true
+/home/adithyan/tv-dashboard/start_tv.sh &
