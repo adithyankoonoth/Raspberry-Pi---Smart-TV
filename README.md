@@ -1,4 +1,4 @@
-# Pi Smart TV — True Black Android TV Dashboard for Raspberry Pi
+# Pi Smart TV — Android TV Dashboard for Raspberry Pi
 
 A lightweight, low-overhead **Android TV-inspired Smart TV interface** built in Python (`tkinter` + `mpv` + `Flask`) specifically tuned for older/constrained boards like the **Raspberry Pi 3B** (1 GB RAM, ARMv7l, Debian Trixie / Raspberry Pi OS).
 
@@ -8,7 +8,7 @@ Instead of running a heavy Electron or browser shell, the entire launcher runs n
 
 ## Features
 
-- **True Black Android TV Home (`native_tv.py`)**:
+- **Android TV Home (`native_tv.py`)**:
   - Pure `#000000` OLED-friendly background with obsidian cards (`#0c0e14`) and high-contrast focus borders (`#ffffff`).
   - **Featured Spotlight Hero** showing the latest phone-transferred video with 1-click **Play Latest**, **Watch YouTube**, and an embedded scannable **QR Remote** card.
   - **D-Pad / Keyboard Arrow Navigation** (`Left` / `Right` / `Up` / `Down` + `Enter`) alongside mouse and phone touchpad support.
