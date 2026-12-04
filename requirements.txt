@@ -1,0 +1,5 @@
+# Python dependencies (on Raspberry Pi OS, Flask & Pillow can also be installed via apt)
+Flask>=3.0.0
+Pillow>=10.0.0
+qrcode>=7.4.2
+yt-dlp>=2025.1.0
